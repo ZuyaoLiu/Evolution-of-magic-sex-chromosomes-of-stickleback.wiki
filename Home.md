@@ -1,4 +1,4 @@
-Welcome to the Complete-sex-chromosome-of-blackspotted-stickleback wiki!
+
 
 Below is the overview of the pipeline of our Y assembly.
 It could be applied to W chromosomes with some minor changes.
